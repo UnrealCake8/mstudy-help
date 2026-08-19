@@ -35,7 +35,7 @@ export default function ClassroomFilesHelpPage() {
             <li><span>3</span><div><strong>Return to MStudy.</strong><p>Open Google Classroom in MStudy and select <strong>Authorise Drive file</strong>.</p></div></li>
             <li><span>4</span><div><strong>Select your copied file.</strong><p>MStudy will extract the readable study content and make it available in Study Games.</p></div></li>
           </ol>
-          <div className="callout warning"><strong>Respect your teacher’s sharing settings.</strong><p>If copying or downloading has been disabled by your teacher or school, do not try to bypass those restrictions.</p></div>
+          <div className="callout warning"><strong>Respect your teacher’s sharing settings.</strong><p>If copying or downloading has been disabled, take a screenshot or contact Hammad Abdullah for help.</p></div>
         </section>
 
         <section>
@@ -62,7 +62,7 @@ export default function ClassroomFilesHelpPage() {
 
         <div className="callout support">
           <strong>Still stuck?</strong>
-          <p>Contact MStudy Support and include the type of file you were trying to use and the exact message MStudy displayed.</p>
+          <p>Contact Hammad Abdullah and include the type of file you were trying to use and the exact message MStudy displayed.</p>
         </div>
       </div>
     </main>
